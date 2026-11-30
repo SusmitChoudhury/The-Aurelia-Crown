@@ -1,0 +1,75 @@
+﻿/* Self-hosted offline-safe typography bundles */
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/playfair/400-normal-02af82f53d05.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/playfair/400-normal-081922df9980.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/playfair/400-normal-129c51a5abbb.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/playfair/400-normal-6fb7b7bc0927.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/playfair/400-normal-cf0ce8ea2fb3.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/playfair/600-normal-02af82f53d05.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/playfair/600-normal-081922df9980.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/playfair/600-normal-129c51a5abbb.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/playfair/600-normal-6fb7b7bc0927.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/playfair/600-normal-cf0ce8ea2fb3.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/playfair/700-normal-02af82f53d05.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/playfair/700-normal-081922df9980.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/playfair/700-normal-129c51a5abbb.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/playfair/700-normal-6fb7b7bc0927.woff2') format('woff2'); }
+@font-face { font-family: 'Playfair Display Local'; font-style: normal; font-weight: 700; font-display: swap; src: url('/fonts/playfair/700-normal-cf0ce8ea2fb3.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-2f0a132845a6.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-3dc663a17daf.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-515de94b28e0.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-578a727306da.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-76998a5c958a.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-8a08af4297df.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-952d6d07288f.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-a4d79136f320.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-ade2571b02ba.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-b563ba0432df.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-bc8964ba8bc7.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-cc885bb252be.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-d1ca226599dc.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-e3a30cccc3b9.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-e7cfd028246f.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-eaef8868f30d.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/inter/400-normal-f6a3626a7224.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-2f0a132845a6.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-3dc663a17daf.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-515de94b28e0.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-578a727306da.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-76998a5c958a.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-8a08af4297df.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-952d6d07288f.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-a4d79136f320.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-ade2571b02ba.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-b563ba0432df.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-bc8964ba8bc7.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-cc885bb252be.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-d1ca226599dc.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-e3a30cccc3b9.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-e7cfd028246f.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-eaef8868f30d.woff2') format('woff2'); }
+@font-face { font-family: 'Inter Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/inter/600-normal-f6a3626a7224.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-0750890a3996.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-168f53131370.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-1cbff3dceeca.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-3a0d6c8ff0d7.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-4fe1101fbd5c.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-542ffc5fc105.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-724cc4a37cea.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-7bf046bf5e0c.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-86883baefe08.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-e633979ec5e4.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-f34208916968.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/mono/400-normal-facce369818b.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-0750890a3996.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-168f53131370.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-1cbff3dceeca.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-3a0d6c8ff0d7.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-4fe1101fbd5c.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-542ffc5fc105.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-724cc4a37cea.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-7bf046bf5e0c.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-86883baefe08.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-e633979ec5e4.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-f34208916968.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono Local'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/mono/600-normal-facce369818b.woff2') format('woff2'); }
+
